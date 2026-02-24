@@ -1,0 +1,18 @@
+<p class="my-2 text-gray-700">
+  Whenever a user is selected, their ID will be reflected and the posts will be fetched again.
+  <br />
+  Also, whenever a new user is added the current selected user will be retained.
+</p>
+<div class="flex gap-2">
+  @for (user of users(); track user.id) {
+    <button class="p-1 px-2 rounded bg-gray-300" (click)="handleClick(user.id)">
+      {{ user.name }}
+    </button>
+  }
+</div>
+<button class="p-1 px-2 rounded bg-gray-300 my-2" (click)="addUser()">Add another user</button>
+<p><b>Selected User ID:</b> {{ selectedId() }}</p>
+<b>POSTS</b>
+@for (post of postResource.value(); track post.id) {
+  <p>{{ post.title }}</p>
+}

@@ -1,6 +1,17 @@
-@for (user of users(); track user.id) {
-  <button (click)="handleClick(user.id)">{{ user.name }}</button>
-}
-@for (post of postResource.value(); track post.id) {
-  <p>{{ post.title }}</p>
-}
+<div class="w-full h-screen">
+  <header class="flex justify-between p-4 bg-gray-300">
+    <p class="text-3xl font-bold">Practice Basics</p>
+    <p class="text-xl font-bold">By Muneer</p>
+  </header>
+  <div class="flex h-full">
+    <aside class="w-[15%] flex flex-col gap-2 p-4 h-full bg-gray-200">
+      @for (route of routes; track route.path) {
+        <a [routerLink]="route.path" class="whitespace-nowrap">{{ route.name }}</a>
+        <hr />
+      }
+    </aside>
+    <main class="flex-1 p-4">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
+</div>
