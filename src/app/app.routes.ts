@@ -12,8 +12,16 @@ export const routes: Routes = [
       import('./components/linked-signal/linked-signal').then((m) => m.LinkedSignal),
   },
   {
-    path: 'forms-signals',
+    path: 'selectors',
+    loadComponent: () => import('./components/selectors/selectors').then((m) => m.Selectors),
+  },
+  {
+    path: 'output',
+    loadComponent: () => import('./components/outputs/outputs').then((m) => m.Outputs),
+  },
+  {
+    path: 'content',
     loadComponent: () =>
-      import('./components/forms-signals/forms-signals').then((m) => m.FormsSignals),
+      import('./components/content/child-content/child-content').then((m) => m.ChildContent),
   },
 ];

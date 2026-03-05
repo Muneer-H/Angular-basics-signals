@@ -3,6 +3,8 @@
   <br />
   Also, whenever a new user is added the current selected user will be retained.
 </p>
+<p class="highlighted"></p>
+<div class="highlighted"></div>
 <div class="flex gap-2">
   @for (user of users(); track user.id) {
     <button class="p-1 px-2 rounded bg-gray-300" (click)="handleClick(user.id)">

@@ -1,20 +1,20 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { FormsSignals } from './forms-signals';
+import { ChildOutput } from './child-output';
 
-describe('FormsSignals', () => {
-  let component: FormsSignals;
-  let fixture: ComponentFixture<FormsSignals>;
+describe('ChildOutput', () => {
+  let component: ChildOutput;
+  let fixture: ComponentFixture<ChildOutput>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [FormsSignals]
+      imports: [ChildOutput]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(FormsSignals);
+    fixture = TestBed.createComponent(ChildOutput);
     component = fixture.componentInstance;
-    fixture.detectChanges();
+    await fixture.whenStable();
   });
 
   it('should create', () => {

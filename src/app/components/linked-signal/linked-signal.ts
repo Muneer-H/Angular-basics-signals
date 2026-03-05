@@ -1,8 +1,9 @@
 import { Component, linkedSignal, resource, signal } from '@angular/core';
+import { Selectors } from '../selectors/selectors';
 
 @Component({
   selector: 'app-linked-signal',
-  imports: [],
+  imports: [Selectors],
   templateUrl: './linked-signal.html',
   styleUrl: './linked-signal.scss',
 })

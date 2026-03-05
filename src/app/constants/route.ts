@@ -4,8 +4,16 @@ const routes = [
     path: 'linked-signal',
   },
   {
-    name: 'Forms With Signals',
-    path: 'forms-signals',
+    name: 'Selectors',
+    path: 'selectors',
+  },
+  {
+    name: 'Output',
+    path: 'output',
+  },
+  {
+    name: 'Content',
+    path: 'content',
   },
 ];
 
